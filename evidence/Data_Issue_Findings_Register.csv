@@ -1,0 +1,9 @@
+finding_id,issue,evidence,decision_or_action,reason,classification
+F01,Duplicate upload,TXN0005 appears twice in source rows,Exclude later repeated transaction ID from accepted total; retain both rows in audit,Repeated transaction_id; verify against source upload identifier,Confirmed by synthetic ID rule
+F02,Genuine similar purchases,TXN_IDENTICAL_A and TXN_IDENTICAL_B have same purchase details,Keep both; distinct transaction IDs represent separate purchases,Different transaction IDs and separate source rows,Retained
+F03,Large event order,TXN_EVENT_001; 120 Whole-wheat Bread units,Include as genuine sales and tag separately from routine demand,Order type COLLEGE_EVENT,Retained as VALID_EVENT
+F04,Invalid quantity,TXN_BAD_001 has quantity -2,Set aside from sales totals; preserve audit row,Quantity must be positive,Rejected
+F05,Missing required quantity,TXN_BAD_002 has blank quantity,Set aside pending source evidence; do not impute,Original row has missing quantity,Rejected / unresolved
+F06,Unknown product,TXN_BAD_003 uses Mystery Loaf,Set aside until product master confirms it,Not in defined product list,Rejected / unresolved
+F07,Confirmed zero report,"Residential Shop, 10 Dec 2026",Record as confirmed zero-sales day,Manager-confirmed report status,Confirmed zero
+F08,Missing report,"Residential Shop, 11 Dec 2026",Do not treat as zero; request report or transaction evidence,Expected report not received,Unknown

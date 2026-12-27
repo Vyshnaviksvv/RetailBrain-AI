@@ -1,0 +1,43 @@
+$ python retailbrain_pipeline.py
+Completed. Rows: 142 | VALID: 137 | UNRESOLVED: 2 | VALID_EVENT: 1 | REJECTED: 1 | DUPLICATE_UPLOAD: 1
+2026-12-27 18:05:12,291 INFO Loaded 70 rows from week1_sales.csv
+2026-12-27 18:05:12,303 INFO Loaded 72 rows from week2_sales.csv
+2026-12-27 18:05:12,750 INFO Accepted 138 of 142 rows
+exit code: 0
+
+$ python scripts/independent_verification.py
+Week 1 | COLLEGE_SHOP | 38 | 288 | 185.0 | 13500.00 | 13500.0 | MATCH
+Week 1 | RESIDENTIAL_SHOP | 30 | 109 | 95.0 | 4795.00 | 4795.0 | MATCH
+Week 2 | COLLEGE_SHOP | 35 | 169 | 80.0 | 7695.00 | 7695.0 | MATCH
+Week 2 | RESIDENTIAL_SHOP | 35 | 178 | 100.0 | 8100.00 | 8100.0 | MATCH
+exit code: 0
+
+$ python scripts/question_and_change_tests.py
+18 question tests, 5 change tests, 0 failed
+exit code: 0
+
+$ python scripts/reproducibility_check.py
+12/12 outputs identical; run_id 24a2752c2eb5
+exit code: 0
+
+$ python scripts/build_visuals.py
+Charts and dashboard written to final/
+exit code: 0
+
+$ python -m unittest discover -s tests -p test_*.py -v
+test_changed_raw_file_is_refused (test_retailbrain.Pipeline.test_changed_raw_file_is_refused) ... ok
+test_every_source_row_has_one_disposition_and_lineage (test_retailbrain.Pipeline.test_every_source_row_has_one_disposition_and_lineage) ... ok
+test_findings_register_covers_every_exception (test_retailbrain.Pipeline.test_findings_register_covers_every_exception) ... ok
+test_genuine_identical_transactions_kept (test_retailbrain.Pipeline.test_genuine_identical_transactions_kept) ... ok
+test_weekly_figures (test_retailbrain.Pipeline.test_weekly_figures) ... ok
+test_zero_missing_and_conflict_are_distinct (test_retailbrain.Pipeline.test_zero_missing_and_conflict_are_distinct) ... ok
+test_each_rule (test_retailbrain.Rules.test_each_rule) ... ok
+test_identical_copy_is_duplicate_but_conflict_accepts_neither (test_retailbrain.Rules.test_identical_copy_is_duplicate_but_conflict_accepts_neither) ... ok
+test_independent_verification (test_retailbrain.Scripts.test_independent_verification) ... ok
+test_questions_and_changes (test_retailbrain.Scripts.test_questions_and_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 9.764s
+
+OK
+exit code: 0

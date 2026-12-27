@@ -1,0 +1,13 @@
+week,store_id,product,units_sold,net_sales,event_units
+Week 1,COLLEGE_SHOP,Milk Bread,67.0,2985.0,0.0
+Week 1,COLLEGE_SHOP,White Bread,38.0,1495.0,0.0
+Week 1,COLLEGE_SHOP,Whole-wheat Bread,183.0,9020.0,120.0
+Week 1,RESIDENTIAL_SHOP,Milk Bread,42.0,1845.0,0.0
+Week 1,RESIDENTIAL_SHOP,White Bread,35.0,1365.0,0.0
+Week 1,RESIDENTIAL_SHOP,Whole-wheat Bread,32.0,1585.0,0.0
+Week 2,COLLEGE_SHOP,Milk Bread,27.0,1215.0,0.0
+Week 2,COLLEGE_SHOP,White Bread,54.0,2125.0,0.0
+Week 2,COLLEGE_SHOP,Whole-wheat Bread,88.0,4355.0,0.0
+Week 2,RESIDENTIAL_SHOP,Milk Bread,60.0,2680.0,0.0
+Week 2,RESIDENTIAL_SHOP,White Bread,40.0,1540.0,0.0
+Week 2,RESIDENTIAL_SHOP,Whole-wheat Bread,78.0,3880.0,0.0

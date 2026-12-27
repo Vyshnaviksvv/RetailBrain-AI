@@ -1,0 +1,5 @@
+week,store_id,transaction_rows,units_sold,gross_sales,discounts,net_sales,event_order_sales,routine_net_sales,expected_reports,reports_received,missing_reports,confirmed_zero_reports,unresolved_rows,rejected_rows,total_type
+Week 1,COLLEGE_SHOP,38,288,13685.0,185.0,13500.0,5900.0,7600.0,7,7,0,0,0,1,RECORDED_TOTAL
+Week 1,RESIDENTIAL_SHOP,30,109,4890.0,95.0,4795.0,0.0,4795.0,7,5,1,1,0,0,KNOWN_SUBTOTAL_INCOMPLETE
+Week 2,COLLEGE_SHOP,35,169,7775.0,80.0,7695.0,0.0,7695.0,7,7,0,0,1,0,KNOWN_SUBTOTAL_INCOMPLETE
+Week 2,RESIDENTIAL_SHOP,35,178,8200.0,100.0,8100.0,0.0,8100.0,7,7,0,0,1,0,KNOWN_SUBTOTAL_INCOMPLETE

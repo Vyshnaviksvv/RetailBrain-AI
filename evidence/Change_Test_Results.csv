@@ -1,0 +1,6 @@
+change,expected,observed,outputs_changed,restored_identical,result
+Quantity +1 on TXN0001,13545.0,13545.0,True,True,PASS
+"Blank discount is set aside, not assumed zero",13365.0,13365.0,True,True,PASS
+Wrong price is set aside,13365.0,13365.0,True,True,PASS
+Reused ID with new content accepts neither,13365.0,13365.0,True,True,PASS
+"Deleted register line becomes unknown, not zero",MISSING_UNKNOWN,MISSING_UNKNOWN,True,True,PASS

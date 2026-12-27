@@ -1,0 +1,29 @@
+report_id,report_date,store_id,report_status,reported_sales_amount,notes
+RPT_2026-12-07_COLLEGE_SHOP,2026-12-07,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-07_RESIDENTIAL_SHOP,2026-12-07,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-08_COLLEGE_SHOP,2026-12-08,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-08_RESIDENTIAL_SHOP,2026-12-08,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-09_COLLEGE_SHOP,2026-12-09,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-09_RESIDENTIAL_SHOP,2026-12-09,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-10_COLLEGE_SHOP,2026-12-10,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-10_RESIDENTIAL_SHOP,2026-12-10,RESIDENTIAL_SHOP,CONFIRMED_ZERO,0.0,Manager confirmed no sales
+RPT_2026-12-11_COLLEGE_SHOP,2026-12-11,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-11_RESIDENTIAL_SHOP,2026-12-11,RESIDENTIAL_SHOP,MISSING,,Expected report not received
+RPT_2026-12-12_COLLEGE_SHOP,2026-12-12,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-12_RESIDENTIAL_SHOP,2026-12-12,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-13_COLLEGE_SHOP,2026-12-13,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-13_RESIDENTIAL_SHOP,2026-12-13,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-14_COLLEGE_SHOP,2026-12-14,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-14_RESIDENTIAL_SHOP,2026-12-14,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-15_COLLEGE_SHOP,2026-12-15,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-15_RESIDENTIAL_SHOP,2026-12-15,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-16_COLLEGE_SHOP,2026-12-16,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-16_RESIDENTIAL_SHOP,2026-12-16,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-17_COLLEGE_SHOP,2026-12-17,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-17_RESIDENTIAL_SHOP,2026-12-17,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-18_COLLEGE_SHOP,2026-12-18,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-18_RESIDENTIAL_SHOP,2026-12-18,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-19_COLLEGE_SHOP,2026-12-19,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-19_RESIDENTIAL_SHOP,2026-12-19,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-20_COLLEGE_SHOP,2026-12-20,COLLEGE_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled
+RPT_2026-12-20_RESIDENTIAL_SHOP,2026-12-20,RESIDENTIAL_SHOP,RECEIVED,,Daily report received; transaction-level totals to be reconciled

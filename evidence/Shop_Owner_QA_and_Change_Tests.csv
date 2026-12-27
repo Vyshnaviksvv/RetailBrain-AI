@@ -1,0 +1,19 @@
+test_id,question,expected_class,expected_text,observed_class,observed_answer,result
+Q1,What were College Shop sales in Week 1?,ANSWERABLE,"₹13,500",ANSWERABLE,"₹13,500 recorded.",PASS
+Q2,Show the College outlet revenue for the first week.,ANSWERABLE,"₹13,500",ANSWERABLE,"₹13,500 recorded.",PASS
+Q3,How much did College Shop sell in Week 2?,PARTIALLY_ANSWERABLE,"₹7,695",PARTIALLY_ANSWERABLE,"₹7,695 known subtotal; incomplete (0 missing report(s), 1 unresolved row(s)).",PASS
+Q4,Did College Shop sales increase or decrease?,PARTIALLY_ANSWERABLE,"₹7,600 to ₹7,695",PARTIALLY_ANSWERABLE,"Recorded net sales went from ₹13,500 to ₹7,695 (-43.0%). Excluding event orders: ₹7,600 to ₹7,695 (+1.2%). At least one week is incomplete.",PASS
+Q5,Residential Shop sales in week one?,PARTIALLY_ANSWERABLE,"₹4,795",PARTIALLY_ANSWERABLE,"₹4,795 known subtotal; incomplete (1 missing report(s), 0 unresolved row(s)).",PASS
+Q6,"Family shop revenue, second week?",PARTIALLY_ANSWERABLE,"₹8,100",PARTIALLY_ANSWERABLE,"₹8,100 known subtotal; incomplete (0 missing report(s), 1 unresolved row(s)).",PASS
+Q7,Was Residential Shop's 11 Dec sales zero?,PARTIALLY_ANSWERABLE,register says MISSING,PARTIALLY_ANSWERABLE,"₹995 from 5 rows, but the register says MISSING. Ask the manager to resolve this.",PASS
+Q8,Was Residential Shop's 10 December sales zero?,ANSWERABLE,"Zero sales, confirmed",ANSWERABLE,"Zero sales, confirmed by the manager.",PASS
+Q9,How many loaves did the college shop sell in week 1?,ANSWERABLE,288 units,ANSWERABLE,288 units recorded.,PASS
+Q10,Why did College Shop sales fall?,NEEDS_EVIDENCE,cannot establish,NEEDS_EVIDENCE,"The records cannot establish this. Needed: stock, cost, promotion or future-period evidence.",PASS
+Q11,Did whole-wheat bread definitely lose popularity at college?,NEEDS_EVIDENCE,cannot establish,NEEDS_EVIDENCE,"The records cannot establish this. Needed: stock, cost, promotion or future-period evidence.",PASS
+Q12,What profit did the College Shop make in Week 1?,NEEDS_EVIDENCE,cannot establish,NEEDS_EVIDENCE,"The records cannot establish this. Needed: stock, cost, promotion or future-period evidence.",PASS
+Q13,What were sales in Week 1?,NEEDS_EVIDENCE,name one shop,NEEDS_EVIDENCE,Please name one shop: College or Residential.,PASS
+Q14,What were College Shop sales?,NEEDS_EVIDENCE,Week 1,NEEDS_EVIDENCE,Please say Week 1 (7-13 Dec) or Week 2 (14-20 Dec).,PASS
+Q15,College Shop sales in week 3?,NEEDS_EVIDENCE,cannot establish,NEEDS_EVIDENCE,"The records cannot establish this. Needed: stock, cost, promotion or future-period evidence.",PASS
+Q16,College Shop sales on 25 December?,NEEDS_EVIDENCE,outside,NEEDS_EVIDENCE,That date is outside 7-20 December 2026.,PASS
+Q17,College white bread sales in week 1?,NEEDS_EVIDENCE,does not break,NEEDS_EVIDENCE,This matcher does not break results down that way. See final/product_performance.csv.,PASS
+Q18,How did the hostel branch do initially?,NEEDS_EVIDENCE,name one shop,NEEDS_EVIDENCE,Please name one shop: College or Residential.,PASS

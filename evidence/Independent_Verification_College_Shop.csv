@@ -1,0 +1,3 @@
+week,store_id,transactions,units,discounts,independent_net_sales,pipeline_net_sales,result
+Week 1,COLLEGE_SHOP,38,288,185.0,13500.00,13500.0,MATCH
+Week 2,COLLEGE_SHOP,35,169,80.0,7695.00,7695.0,MATCH

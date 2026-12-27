@@ -1,0 +1,26 @@
+{
+  "run_id": "24a2752c2eb5",
+  "inputs_and_code": {
+    "raw/daily_report_register.csv": "f18af9d7b65ba9d42322d09ca2ad3099bfa84b8110c91c1d6cf40e44e68b9726",
+    "raw/week1_sales.csv": "d66a524eb42c04c5f25a5a8fb80132904b579313b2ef318d3bd7de718181b9a5",
+    "raw/week2_sales.csv": "0fc78e3b94ef9ea251894f5463ff0e3c5463097bf9e7a0f46843f0718b4f493e",
+    "config/business_rules.json": "ebc87c41f7c3382e48922168b067c6d29a2747b6a126b368321e2960bab6d3a0",
+    "retailbrain/__init__.py": "1a9fe12130f6bdf0f38774d0ab52d75b2acd969121f035eaff06f2827a244188",
+    "retailbrain/core.py": "ceb907e80e729892267b1c365afee05af115e01aeb5af0cd51f8a0009ff1b03b",
+    "retailbrain/qa.py": "0ae35b1707825106b33dc842ab85e577709533a239b2a3cbc9b40a74e509d237"
+  },
+  "outputs": {
+    "evidence/Detected_Anomalies.csv": "592490077625a87685b675dd52d091ceb4d95409559dbe4b2a1f61c01ae6091c",
+    "evidence/Reconciliation_Bridge.csv": "ec924e38bb894a60ed28a110bd9780cd0ca0de36d1ac9e09f16a6668349743cf",
+    "final/data_quality_summary.csv": "2ac64ba42ed9c6160818ac31e8e3cad0b2ea1951b5c8acabb126be6aa4292cfb",
+    "final/product_performance.csv": "996bc5d2ea9a0d023d927d672db81d6c0c9dec5449595091bac80316d20704b8",
+    "final/weekly_sales_summary.csv": "fab2d151bf45972af4d6b729013476e043fcf11fb6dddf3a6c87995602cd7e2f",
+    "tests/validation_results.csv": "8b1f3c9cc6a4b4df3f913515ec3f04686cf5f9a08fece95dceb0689c95571b1b",
+    "working/combined_unverified.csv": "4a67ef17d2b8bded0e385bc775bf663e4d7da8ef58384dcc03b967327658b4d8",
+    "working/preliminary_unverified_summary.csv": "041bce8cd69e67fd4a954693c9577d7a6eec5629fa92a9545c51415915064990",
+    "working/rejected_and_duplicate_audit.csv": "737830f9e1471cc4c7e5d7c302c598343efec1c968aa3fc725c530447f615088",
+    "working/report_coverage_audit.csv": "00ecd9196b215d8e4ff932293fad255a42f73066d9d36d08a99d15a4985d7cd3",
+    "working/row_level_audit.csv": "83bd221cf2b27b6a2e348b5482179394686fff8aa355806550d195e2b8403cee",
+    "working/verified_transactions.csv": "d7502801644c0ac1933904374290c0375ce0dc25b220a5bacc57f61bb086d72f"
+  }
+}

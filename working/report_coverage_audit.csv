@@ -1,0 +1,29 @@
+week,report_date,store_id,report_status,in_register,source_rows,accepted_rows,accepted_net_sales,day_state,notes
+Week 1,2026-12-07,COLLEGE_SHOP,RECEIVED,True,6,5,635.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-07,RESIDENTIAL_SHOP,RECEIVED,True,5,5,905.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-08,COLLEGE_SHOP,RECEIVED,True,7,7,1505.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-08,RESIDENTIAL_SHOP,RECEIVED,True,5,5,1060.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-09,COLLEGE_SHOP,RECEIVED,True,6,5,1390.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-09,RESIDENTIAL_SHOP,RECEIVED,True,5,5,435.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-10,COLLEGE_SHOP,RECEIVED,True,5,5,960.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-10,RESIDENTIAL_SHOP,CONFIRMED_ZERO,True,0,0,0.0,CONFIRMED_ZERO,Manager confirmed no sales
+Week 1,2026-12-11,COLLEGE_SHOP,RECEIVED,True,5,5,1170.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-11,RESIDENTIAL_SHOP,MISSING,True,5,5,995.0,CONFLICT_MISSING_BUT_ROWS,Expected report not received
+Week 1,2026-12-12,COLLEGE_SHOP,RECEIVED,True,6,6,6995.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-12,RESIDENTIAL_SHOP,RECEIVED,True,5,5,675.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-13,COLLEGE_SHOP,RECEIVED,True,5,5,845.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 1,2026-12-13,RESIDENTIAL_SHOP,RECEIVED,True,5,5,725.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-14,COLLEGE_SHOP,RECEIVED,True,5,5,1015.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-14,RESIDENTIAL_SHOP,RECEIVED,True,5,5,970.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-15,COLLEGE_SHOP,RECEIVED,True,5,5,580.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-15,RESIDENTIAL_SHOP,RECEIVED,True,5,5,1150.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-16,COLLEGE_SHOP,RECEIVED,True,5,5,895.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-16,RESIDENTIAL_SHOP,RECEIVED,True,6,5,1320.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-17,COLLEGE_SHOP,RECEIVED,True,6,5,1475.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-17,RESIDENTIAL_SHOP,RECEIVED,True,5,5,920.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-18,COLLEGE_SHOP,RECEIVED,True,5,5,1675.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-18,RESIDENTIAL_SHOP,RECEIVED,True,5,5,1050.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-19,COLLEGE_SHOP,RECEIVED,True,5,5,1230.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-19,RESIDENTIAL_SHOP,RECEIVED,True,5,5,1070.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-20,COLLEGE_SHOP,RECEIVED,True,5,5,825.0,REPORTED,Daily report received; transaction-level totals to be reconciled
+Week 2,2026-12-20,RESIDENTIAL_SHOP,RECEIVED,True,5,5,1620.0,REPORTED,Daily report received; transaction-level totals to be reconciled

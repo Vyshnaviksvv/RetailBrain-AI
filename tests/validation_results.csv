@@ -1,0 +1,9 @@
+test,observed,expected,passed
+Every source row has one disposition,142.0,142.0,True
+Raw row IDs are unique,142.0,142.0,True
+Duplicate IDs among accepted rows,0.0,0.0,True
+Accepted rows with non-positive quantity,0.0,0.0,True
+Accepted rows without net amount,0.0,0.0,True
+Store-days in coverage table,28.0,28.0,True
+Money bridge rows that do not balance,0.0,0.0,True
+Weekly total equals accepted rows,34090.0,34090.0,True

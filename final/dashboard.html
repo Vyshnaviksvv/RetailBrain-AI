@@ -1,0 +1,145 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>RetailBrain AI dashboard</title>
+<style>body{font-family:DejaVu Sans,Arial,sans-serif;margin:24px;max-width:1000px;color:#1d2630}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #ccd;padding:5px 8px;text-align:left}
+img{max-width:100%}.CONFLICT{background:#f6b8b8}.MISSING{background:#f6d88a}.CONFIRMED{background:#c9e4f5}
+.note{background:#fff4d6;padding:12px}</style>
+<h1>RetailBrain AI: what the records support</h1>
+<p class="note">Synthetic demonstration data. Totals are recorded transactions, not proof of all sales.</p>
+<h2>Weekly figures</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>week</th>
+      <th>store_id</th>
+      <th>transaction_rows</th>
+      <th>units_sold</th>
+      <th>discounts</th>
+      <th>net_sales</th>
+      <th>routine_net_sales</th>
+      <th>total_type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Week 1</td>
+      <td>COLLEGE_SHOP</td>
+      <td>38</td>
+      <td>288</td>
+      <td>185</td>
+      <td>13,500</td>
+      <td>7,600</td>
+      <td>RECORDED_TOTAL</td>
+    </tr>
+    <tr>
+      <td>Week 1</td>
+      <td>RESIDENTIAL_SHOP</td>
+      <td>30</td>
+      <td>109</td>
+      <td>95</td>
+      <td>4,795</td>
+      <td>4,795</td>
+      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
+    </tr>
+    <tr>
+      <td>Week 2</td>
+      <td>COLLEGE_SHOP</td>
+      <td>35</td>
+      <td>169</td>
+      <td>80</td>
+      <td>7,695</td>
+      <td>7,695</td>
+      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
+    </tr>
+    <tr>
+      <td>Week 2</td>
+      <td>RESIDENTIAL_SHOP</td>
+      <td>35</td>
+      <td>178</td>
+      <td>100</td>
+      <td>8,100</td>
+      <td>8,100</td>
+      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
+    </tr>
+  </tbody>
+</table><img src="weekly_sales_comparison.png" alt="Weekly sales">
+<h2>Daily coverage</h2><table><tr><th>Date</th><th>College</th><th>Residential</th></tr><tr><td>2026-12-07</td><td class="REPORTED">Reported · ₹635</td><td class="REPORTED">Reported · ₹905</td></tr><tr><td>2026-12-08</td><td class="REPORTED">Reported · ₹1,505</td><td class="REPORTED">Reported · ₹1,060</td></tr><tr><td>2026-12-09</td><td class="REPORTED">Reported · ₹1,390</td><td class="REPORTED">Reported · ₹435</td></tr><tr><td>2026-12-10</td><td class="REPORTED">Reported · ₹960</td><td class="CONFIRMED">Confirmed zero · ₹0</td></tr><tr><td>2026-12-11</td><td class="REPORTED">Reported · ₹1,170</td><td class="CONFLICT">CONFLICT · ₹995</td></tr><tr><td>2026-12-12</td><td class="REPORTED">Reported · ₹6,995</td><td class="REPORTED">Reported · ₹675</td></tr><tr><td>2026-12-13</td><td class="REPORTED">Reported · ₹845</td><td class="REPORTED">Reported · ₹725</td></tr><tr><td>2026-12-14</td><td class="REPORTED">Reported · ₹1,015</td><td class="REPORTED">Reported · ₹970</td></tr><tr><td>2026-12-15</td><td class="REPORTED">Reported · ₹580</td><td class="REPORTED">Reported · ₹1,150</td></tr><tr><td>2026-12-16</td><td class="REPORTED">Reported · ₹895</td><td class="REPORTED">Reported · ₹1,320</td></tr><tr><td>2026-12-17</td><td class="REPORTED">Reported · ₹1,475</td><td class="REPORTED">Reported · ₹920</td></tr><tr><td>2026-12-18</td><td class="REPORTED">Reported · ₹1,675</td><td class="REPORTED">Reported · ₹1,050</td></tr><tr><td>2026-12-19</td><td class="REPORTED">Reported · ₹1,230</td><td class="REPORTED">Reported · ₹1,070</td></tr><tr><td>2026-12-20</td><td class="REPORTED">Reported · ₹825</td><td class="REPORTED">Reported · ₹1,620</td></tr></table>
+<h2>Products</h2><img src="product_units.png" alt="Product units">
+<h2>Findings</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>finding_id</th>
+      <th>issue</th>
+      <th>evidence</th>
+      <th>decision_or_action</th>
+      <th>reason</th>
+      <th>classification</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>F01</td>
+      <td>Duplicate upload</td>
+      <td>TXN0005 appears twice in source rows</td>
+      <td>Exclude later repeated transaction ID from accepted total; retain both rows in audit</td>
+      <td>Repeated transaction_id; verify against source upload identifier</td>
+      <td>Confirmed by synthetic ID rule</td>
+    </tr>
+    <tr>
+      <td>F02</td>
+      <td>Genuine similar purchases</td>
+      <td>TXN_IDENTICAL_A and TXN_IDENTICAL_B have same purchase details</td>
+      <td>Keep both; distinct transaction IDs represent separate purchases</td>
+      <td>Different transaction IDs and separate source rows</td>
+      <td>Retained</td>
+    </tr>
+    <tr>
+      <td>F03</td>
+      <td>Large event order</td>
+      <td>TXN_EVENT_001; 120 Whole-wheat Bread units</td>
+      <td>Include as genuine sales and tag separately from routine demand</td>
+      <td>Order type COLLEGE_EVENT</td>
+      <td>Retained as VALID_EVENT</td>
+    </tr>
+    <tr>
+      <td>F04</td>
+      <td>Invalid quantity</td>
+      <td>TXN_BAD_001 has quantity -2</td>
+      <td>Set aside from sales totals; preserve audit row</td>
+      <td>Quantity must be positive</td>
+      <td>Rejected</td>
+    </tr>
+    <tr>
+      <td>F05</td>
+      <td>Missing required quantity</td>
+      <td>TXN_BAD_002 has blank quantity</td>
+      <td>Set aside pending source evidence; do not impute</td>
+      <td>Original row has missing quantity</td>
+      <td>Rejected / unresolved</td>
+    </tr>
+    <tr>
+      <td>F06</td>
+      <td>Unknown product</td>
+      <td>TXN_BAD_003 uses Mystery Loaf</td>
+      <td>Set aside until product master confirms it</td>
+      <td>Not in defined product list</td>
+      <td>Rejected / unresolved</td>
+    </tr>
+    <tr>
+      <td>F07</td>
+      <td>Confirmed zero report</td>
+      <td>Residential Shop, 10 Dec 2026</td>
+      <td>Record as confirmed zero-sales day</td>
+      <td>Manager-confirmed report status</td>
+      <td>Confirmed zero</td>
+    </tr>
+    <tr>
+      <td>F08</td>
+      <td>Missing report</td>
+      <td>Residential Shop, 11 Dec 2026</td>
+      <td>Do not treat as zero; request report or transaction evidence</td>
+      <td>Expected report not received</td>
+      <td>Unknown</td>
+    </tr>
+  </tbody>
+</table>
+</html>

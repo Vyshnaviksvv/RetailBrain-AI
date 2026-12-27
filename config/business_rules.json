@@ -1,0 +1,8 @@
+{
+  "business": "Nisha's Bread & Bakery (fictional)",
+  "stores": ["COLLEGE_SHOP", "RESIDENTIAL_SHOP"],
+  "products": {"White Bread": 40, "Whole-wheat Bread": 50, "Milk Bread": 45},
+  "sales_channels": ["Counter", "Online"],
+  "order_types": ["REGULAR", "COLLEGE_EVENT"],
+  "weeks": {"Week 1": ["2026-12-07", "2026-12-13"], "Week 2": ["2026-12-14", "2026-12-20"]}
+}
