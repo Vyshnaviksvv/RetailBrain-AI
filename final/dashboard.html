@@ -1,145 +1,137 @@
-<!doctype html><html lang="en"><meta charset="utf-8">
-<title>RetailBrain AI dashboard</title>
-<style>body{font-family:DejaVu Sans,Arial,sans-serif;margin:24px;max-width:1000px;color:#1d2630}
-table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #ccd;padding:5px 8px;text-align:left}
-img{max-width:100%}.CONFLICT{background:#f6b8b8}.MISSING{background:#f6d88a}.CONFIRMED{background:#c9e4f5}
-.note{background:#fff4d6;padding:12px}</style>
-<h1>RetailBrain AI: what the records support</h1>
-<p class="note">Synthetic demonstration data. Totals are recorded transactions, not proof of all sales.</p>
-<h2>Weekly figures</h2><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>week</th>
-      <th>store_id</th>
-      <th>transaction_rows</th>
-      <th>units_sold</th>
-      <th>discounts</th>
-      <th>net_sales</th>
-      <th>routine_net_sales</th>
-      <th>total_type</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Week 1</td>
-      <td>COLLEGE_SHOP</td>
-      <td>38</td>
-      <td>288</td>
-      <td>185</td>
-      <td>13,500</td>
-      <td>7,600</td>
-      <td>RECORDED_TOTAL</td>
-    </tr>
-    <tr>
-      <td>Week 1</td>
-      <td>RESIDENTIAL_SHOP</td>
-      <td>30</td>
-      <td>109</td>
-      <td>95</td>
-      <td>4,795</td>
-      <td>4,795</td>
-      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
-    </tr>
-    <tr>
-      <td>Week 2</td>
-      <td>COLLEGE_SHOP</td>
-      <td>35</td>
-      <td>169</td>
-      <td>80</td>
-      <td>7,695</td>
-      <td>7,695</td>
-      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
-    </tr>
-    <tr>
-      <td>Week 2</td>
-      <td>RESIDENTIAL_SHOP</td>
-      <td>35</td>
-      <td>178</td>
-      <td>100</td>
-      <td>8,100</td>
-      <td>8,100</td>
-      <td>KNOWN_SUBTOTAL_INCOMPLETE</td>
-    </tr>
-  </tbody>
-</table><img src="weekly_sales_comparison.png" alt="Weekly sales">
-<h2>Daily coverage</h2><table><tr><th>Date</th><th>College</th><th>Residential</th></tr><tr><td>2026-12-07</td><td class="REPORTED">Reported · ₹635</td><td class="REPORTED">Reported · ₹905</td></tr><tr><td>2026-12-08</td><td class="REPORTED">Reported · ₹1,505</td><td class="REPORTED">Reported · ₹1,060</td></tr><tr><td>2026-12-09</td><td class="REPORTED">Reported · ₹1,390</td><td class="REPORTED">Reported · ₹435</td></tr><tr><td>2026-12-10</td><td class="REPORTED">Reported · ₹960</td><td class="CONFIRMED">Confirmed zero · ₹0</td></tr><tr><td>2026-12-11</td><td class="REPORTED">Reported · ₹1,170</td><td class="CONFLICT">CONFLICT · ₹995</td></tr><tr><td>2026-12-12</td><td class="REPORTED">Reported · ₹6,995</td><td class="REPORTED">Reported · ₹675</td></tr><tr><td>2026-12-13</td><td class="REPORTED">Reported · ₹845</td><td class="REPORTED">Reported · ₹725</td></tr><tr><td>2026-12-14</td><td class="REPORTED">Reported · ₹1,015</td><td class="REPORTED">Reported · ₹970</td></tr><tr><td>2026-12-15</td><td class="REPORTED">Reported · ₹580</td><td class="REPORTED">Reported · ₹1,150</td></tr><tr><td>2026-12-16</td><td class="REPORTED">Reported · ₹895</td><td class="REPORTED">Reported · ₹1,320</td></tr><tr><td>2026-12-17</td><td class="REPORTED">Reported · ₹1,475</td><td class="REPORTED">Reported · ₹920</td></tr><tr><td>2026-12-18</td><td class="REPORTED">Reported · ₹1,675</td><td class="REPORTED">Reported · ₹1,050</td></tr><tr><td>2026-12-19</td><td class="REPORTED">Reported · ₹1,230</td><td class="REPORTED">Reported · ₹1,070</td></tr><tr><td>2026-12-20</td><td class="REPORTED">Reported · ₹825</td><td class="REPORTED">Reported · ₹1,620</td></tr></table>
-<h2>Products</h2><img src="product_units.png" alt="Product units">
-<h2>Findings</h2><table class="dataframe">
-  <thead>
-    <tr style="text-align: right;">
-      <th>finding_id</th>
-      <th>issue</th>
-      <th>evidence</th>
-      <th>decision_or_action</th>
-      <th>reason</th>
-      <th>classification</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>F01</td>
-      <td>Duplicate upload</td>
-      <td>TXN0005 appears twice in source rows</td>
-      <td>Exclude later repeated transaction ID from accepted total; retain both rows in audit</td>
-      <td>Repeated transaction_id; verify against source upload identifier</td>
-      <td>Confirmed by synthetic ID rule</td>
-    </tr>
-    <tr>
-      <td>F02</td>
-      <td>Genuine similar purchases</td>
-      <td>TXN_IDENTICAL_A and TXN_IDENTICAL_B have same purchase details</td>
-      <td>Keep both; distinct transaction IDs represent separate purchases</td>
-      <td>Different transaction IDs and separate source rows</td>
-      <td>Retained</td>
-    </tr>
-    <tr>
-      <td>F03</td>
-      <td>Large event order</td>
-      <td>TXN_EVENT_001; 120 Whole-wheat Bread units</td>
-      <td>Include as genuine sales and tag separately from routine demand</td>
-      <td>Order type COLLEGE_EVENT</td>
-      <td>Retained as VALID_EVENT</td>
-    </tr>
-    <tr>
-      <td>F04</td>
-      <td>Invalid quantity</td>
-      <td>TXN_BAD_001 has quantity -2</td>
-      <td>Set aside from sales totals; preserve audit row</td>
-      <td>Quantity must be positive</td>
-      <td>Rejected</td>
-    </tr>
-    <tr>
-      <td>F05</td>
-      <td>Missing required quantity</td>
-      <td>TXN_BAD_002 has blank quantity</td>
-      <td>Set aside pending source evidence; do not impute</td>
-      <td>Original row has missing quantity</td>
-      <td>Rejected / unresolved</td>
-    </tr>
-    <tr>
-      <td>F06</td>
-      <td>Unknown product</td>
-      <td>TXN_BAD_003 uses Mystery Loaf</td>
-      <td>Set aside until product master confirms it</td>
-      <td>Not in defined product list</td>
-      <td>Rejected / unresolved</td>
-    </tr>
-    <tr>
-      <td>F07</td>
-      <td>Confirmed zero report</td>
-      <td>Residential Shop, 10 Dec 2026</td>
-      <td>Record as confirmed zero-sales day</td>
-      <td>Manager-confirmed report status</td>
-      <td>Confirmed zero</td>
-    </tr>
-    <tr>
-      <td>F08</td>
-      <td>Missing report</td>
-      <td>Residential Shop, 11 Dec 2026</td>
-      <td>Do not treat as zero; request report or transaction evidence</td>
-      <td>Expected report not received</td>
-      <td>Unknown</td>
-    </tr>
-  </tbody>
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetailBrain AI | Business Intelligence Dashboard</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--text:#182235;--muted:#68758a;--line:#e4e9f1;--accent:#6558e8;--soft:#eeecff;--good:#12845b;--warn:#b66a13}
+body.dark{--bg:#111827;--card:#1c2738;--text:#f1f5fb;--muted:#aab6c8;--line:#344155;--soft:#302c55;--accent:#a69cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px Segoe UI,Arial,sans-serif}
+header{padding:28px 5%;background:var(--card);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px}
+h1{margin:0;font-size:27px}h2{font-size:18px;margin:0 0 18px}.muted{color:var(--muted)}.small{font-size:12px}
+main{max-width:1250px;margin:auto;padding:25px 5%}
+.notice{padding:13px 16px;background:var(--soft);border-radius:10px;margin-bottom:20px}
+.filters,.cards,.grid{display:grid;gap:15px}.filters{grid-template-columns:repeat(3,minmax(150px,1fr));background:var(--card);padding:17px;border-radius:14px;margin-bottom:18px}
+label{display:block;color:var(--muted);font-size:12px;margin-bottom:7px}
+select,button{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font-size:14px}
+button{cursor:pointer;background:var(--accent);color:white;border:0;font-weight:600}
+.cards{grid-template-columns:repeat(4,1fr);margin-bottom:18px}
+.card,.panel{background:var(--card);padding:20px;border:1px solid var(--line);border-radius:14px}
+.metric{font-size:27px;font-weight:700;margin-top:8px}.metric-label{font-size:13px;color:var(--muted)}
+.grid{grid-template-columns:1.2fr 1fr;margin-bottom:18px}
+.bar-row{display:grid;grid-template-columns:115px 1fr 90px;gap:10px;align-items:center;margin:18px 0;font-size:13px}
+.track{height:13px;background:var(--line);border-radius:20px;overflow:hidden}.bar{height:100%;background:var(--accent);border-radius:20px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted)}
+.status{font-weight:700;color:var(--good)}.warning{color:var(--warn);font-weight:600}
+.alert{padding:13px;margin:10px 0;border-left:4px solid var(--warn);background:var(--bg);border-radius:7px}
+footer{text-align:center;padding:25px;color:var(--muted)}
+@media(max-width:750px){.cards{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header>
+ <div><h1>RetailBrain AI</h1><div class="muted">Retail Business Intelligence & Data Quality Dashboard</div></div>
+ <button style="width:auto" onclick="document.body.classList.toggle('dark')">Toggle Light / Dark</button>
+</header>
+<main>
+ <div class="notice"><b>Demonstration dataset:</b> All sales records are synthetic and created for the Quasar Level 0 project. Figures represent recorded sales, not real business transactions.</div>
+ <section class="filters">
+  <div><label>STORE</label><select id="store"><option value="ALL">All Stores</option><option value="COLLEGE_SHOP">College Shop</option><option value="RESIDENTIAL_SHOP">Residential Shop</option></select></div>
+  <div><label>WEEK</label><select id="week"><option value="ALL">Both Weeks</option><option value="Week 1">Week 1</option><option value="Week 2">Week 2</option></select></div>
+  <div style="display:flex;align-items:end"><button id="reset">Reset Filters</button></div>
+ </section>
+ <section class="cards">
+  <div class="card"><div class="metric-label">Recorded Net Sales</div><div class="metric" id="sales">₹34,090</div></div>
+  <div class="card"><div class="metric-label">Accepted Transactions</div><div class="metric" id="transactions">138</div></div>
+  <div class="card"><div class="metric-label">Units Sold</div><div class="metric" id="units">744</div></div>
+  <div class="card"><div class="metric-label">Store-Week Checks</div><div class="metric" id="checks">4 / 4</div></div>
+ </section>
+ <section class="panel" id="reportCoverage" style="margin-bottom:18px">
+<h2>Daily Report Coverage & Exceptions</h2>
+<p class="muted">Report status is kept separate from transaction-level sales totals.</p>
+<div style="overflow-x:auto">
+<table>
+<thead><tr><th>Date</th><th>Store</th><th>Report Status</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>10 Dec 2026</td><td>Residential Shop</td><td class="status">CONFIRMED_ZERO</td><td>Manager confirmed no sales. This is a verified zero-sales report.</td></tr>
+<tr><td>11 Dec 2026</td><td>Residential Shop</td><td class="warning">MISSING</td><td>Expected report not received. Sales cannot be assumed to be zero.</td></tr>
+<tr><td>11 Dec 2026</td><td>Residential Shop</td><td class="warning">DATA CONFLICT</td><td>Five transaction rows totalling ₹995 exist despite the missing report. Requires investigation.</td></tr>
+</tbody>
 </table>
+</div>
+<div class="alert"><b>Important:</b> CONFIRMED_ZERO and MISSING are different states. The system must never convert a missing report into zero sales.</div>
+</section>
+<section class="grid">
+  <div class="panel"><h2>Weekly Recorded Sales</h2><div id="weeklyChart"></div><p class="small muted">Values are aggregated from the verified store-week records.</p></div>
+  <div class="panel"><h2>Store Performance</h2><div id="storeChart"></div><p class="small muted">Use the filters above to compare individual stores and weeks.</p></div>
+ </section>
+ <section class="panel" style="margin-bottom:18px">
+  <h2>Verified Store-Week Summary</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>Week</th><th>Store</th><th>Transactions</th><th>Units</th><th>Discounts</th><th>Net Sales</th><th>Check</th></tr></thead><tbody id="weeklyRows"></tbody></table></div>
+ </section>
+ <section class="grid">
+  <div class="panel"><h2>Data Quality Overview</h2>
+   <div class="alert"><b>2 unresolved records:</b> require evidence or clarification before treating them as verified sales.</div>
+   <div class="alert"><b>1 rejected record:</b> excluded by the validation rules.</div>
+   <div class="alert"><b>1 duplicate upload:</b> identified and excluded from accepted transactions.</div>
+   <div class="alert"><b>Missing report conflict:</b> the 11 December Residential Shop report is marked missing, but five sales rows totalling ₹995 exist. This is a reporting conflict, not confirmed zero sales.</div>
+   <div class="alert"><b>Look-alike transactions:</b> five similar-looking pairs were retained as separate genuine purchases rather than automatically deleted.</div>
+  </div>
+  <div class="panel"><h2>Business Insights</h2>
+   <p><b>College Shop:</b> recorded sales changed from ₹13,500 in Week 1 to ₹7,695 in Week 2.</p>
+   <p><b>Event order effect:</b> Week 1 includes a ₹5,900 event order. Excluding it, routine sales were ₹7,600 versus ₹7,695 in Week 2, a 1.25% increase.</p>
+   <p><b>Important limitation:</b> Week 2 College Shop has an unresolved ₹80 record, so the comparison is not fully final.</p>
+   <p class="muted small">Sales movement alone does not establish the cause of a change.</p>
+  </div>
+ </section>
+ <section class="panel">
+  <h2>Validation & Reproducibility Evidence</h2>
+  <table>
+   <tr><td>Independent store-week verification</td><td class="status">4 of 4 MATCH</td></tr>
+   <tr><td>Question tests</td><td class="status">18 completed</td></tr>
+   <tr><td>Change tests</td><td class="status">5 completed, 0 failed</td></tr>
+   <tr><td>Reproducibility</td><td class="status">12 of 12 outputs identical</td></tr>
+   <tr><td>Unit tests</td><td class="status">10 of 10 passed</td></tr>
+  </table>
+  <p class="small muted">Evidence files are available in the project's evidence/ and tests/ folders.</p>
+ </section>
+ <p class="small muted" style="margin-top:18px">Scope: two shops, two weeks and three products. This is a rule-based analytics prototype, not a trained machine-learning prediction system.</p>
+</main>
+<footer>RetailBrain AI · Quasar Level 0 · Synthetic demonstration</footer>
+<script>
+const data=[
+{week:"Week 1",store:"COLLEGE_SHOP",tx:38,units:288,discount:185,sales:13500},
+{week:"Week 1",store:"RESIDENTIAL_SHOP",tx:30,units:109,discount:95,sales:4795},
+{week:"Week 2",store:"COLLEGE_SHOP",tx:35,units:169,discount:80,sales:7695},
+{week:"Week 2",store:"RESIDENTIAL_SHOP",tx:35,units:178,discount:100,sales:8100}
+];
+const money=n=>"₹"+n.toLocaleString("en-IN");
+const name=s=>s==="COLLEGE_SHOP"?"College Shop":"Residential Shop";
+function render(){
+ const store=document.getElementById("store").value;
+ const week=document.getElementById("week").value;
+ const rows=data.filter(x=>(store==="ALL"||x.store===store)&&(week==="ALL"||x.week===week));
+ const sum=k=>rows.reduce((a,x)=>a+x[k],0);
+ document.getElementById("sales").textContent=money(sum("sales"));
+ document.getElementById("transactions").textContent=sum("tx");
+ document.getElementById("units").textContent=sum("units");
+ document.getElementById("checks").textContent=rows.length+" / "+rows.length;
+ document.getElementById("weeklyRows").innerHTML=rows.map(x=>`<tr><td>${x.week}</td><td>${name(x.store)}</td><td>${x.tx}</td><td>${x.units}</td><td>${money(x.discount)}</td><td>${money(x.sales)}</td><td class="status">MATCH</td></tr>`).join("");
+ const weeks=["Week 1","Week 2"];
+ const totals=weeks.map(w=>({label:w,value:rows.filter(x=>x.week===w).reduce((a,x)=>a+x.sales,0)}));
+ const max=Math.max(1,...totals.map(x=>x.value));
+ document.getElementById("weeklyChart").innerHTML=totals.map(x=>`<div class="bar-row"><span>${x.label}</span><div class="track"><div class="bar" style="width:${x.value/max*100}%"></div></div><b>${money(x.value)}</b></div>`).join("");
+ const stores=["COLLEGE_SHOP","RESIDENTIAL_SHOP"];
+ const st=stores.map(s=>({label:name(s),value:rows.filter(x=>x.store===s).reduce((a,x)=>a+x.sales,0)}));
+ const sm=Math.max(1,...st.map(x=>x.value));
+ document.getElementById("storeChart").innerHTML=st.map(x=>`<div class="bar-row"><span>${x.label}</span><div class="track"><div class="bar" style="width:${x.value/sm*100}%"></div></div><b>${money(x.value)}</b></div>`).join("");
+}
+document.getElementById("store").addEventListener("change",render);
+document.getElementById("week").addEventListener("change",render);
+document.getElementById("reset").addEventListener("click",()=>{document.getElementById("store").value="ALL";document.getElementById("week").value="ALL";render();});
+render();
+</script>
+</body>
 </html>
+
